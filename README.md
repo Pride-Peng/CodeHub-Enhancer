@@ -2,9 +2,11 @@
 
 > A Liquid Glass–styled browser extension that enhances code browsing on GitHub, Gitee, and GitLab. Manifest V3, MIT licensed, fully free.
 
-\[!\[License: MIT]([https://img.shields.io/badge/License-MIT-blue.svg](https://img.shields.io/badge/License-MIT-blue.svg))](LICENSE)
-\[!\[Chrome]([https://img.shields.io/badge/Chrome-102+-success.svg](https://img.shields.io/badge/Chrome-102+-success.svg))](#compatibility)
-\[!\[Edge]([https://img.shields.io/badge/Edge-102+-success.svg](https://img.shields.io/badge/Edge-102+-success.svg))](#compatibility)
+<img width="82" height="21" alt="image" src="https://github.com/user-attachments/assets/b986619d-3a54-4c34-97c3-d24b6cf94834" />
+<img width="93" height="23" alt="image" src="https://github.com/user-attachments/assets/3067c233-3fb4-4b67-8951-930dd5cbf38e" />
+<img width="77" height="20" alt="image" src="https://github.com/user-attachments/assets/b69cd26c-87ce-4fe3-a81b-2e717f542d58" />
+
+
 
 ***
 
